@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/img/logo.png" width="96" alt="DataSquad Cristal">
+<img src="docs/img/banner.jpg" width="100%" alt="DataSquad Cristal">
 
 # DataSquad Cristal
 
@@ -15,7 +15,8 @@ Abre un modelo de machine learning, mételo con tus datos y ve, paso a paso y co
 
 [**Sitio web**](https://datasquad.pages.dev/cristal/) ·
 [**Descargar**](https://datasquad.pages.dev/suite/) ·
-[**Contacto**](mailto:datasquadoficial@gmail.com)
+[**Contacto**](mailto:datasquadoficial@gmail.com) ·
+[**English**](README.en.md)
 
 </div>
 
